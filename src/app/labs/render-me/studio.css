@@ -1,0 +1,27 @@
+#render-me,#render-me *{box-sizing:border-box}
+#render-me{display:block;color:#19212e;max-width:1240px;margin:auto;padding:0 clamp(12px,3vw,40px);font:14px/1.6 system-ui,sans-serif}
+#render-me *{font:inherit;color:inherit;margin:0}
+#render-me .rm-intro{display:flex;align-items:baseline;gap:8px 24px;flex-wrap:wrap;margin-bottom:24px}
+#render-me h1{font:bold clamp(40px,6vw,72px)/1 Arial;letter-spacing:-.07em}
+#render-me h1 span,#render-me a{color:#2445ce}
+#render-me .rm-work{display:grid;grid-template-columns:288px minmax(0,1fr);gap:28px}
+#render-me aside{display:flex;flex-direction:column;gap:10px}
+#render-me h2{font-weight:700;margin:8px 0 2px}
+#render-me .rm-themes{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:10px}
+#render-me button,#render-me textarea{display:block;background:white;border:1px solid #d3d8e1;border-radius:8px;padding:10px;width:100%;font-size:13px}
+#render-me button,#render-me summary{cursor:pointer}
+#render-me button:hover,#render-me button[aria-pressed=true]{background:#edf1ff;border-color:#2545cb;color:#1738b8}
+#render-me button.primary{background:#2041cd;color:white;border-color:#2041cd;font-weight:bold}
+#render-me button:disabled{opacity:.6;cursor:default}
+#render-me .rm-themes button{text-align:left;white-space:nowrap}
+#render-me i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px}
+#render-me textarea{resize:vertical;font-size:16px;margin-bottom:6px}
+#render-me p{color:#535f73}
+#render-me aside p,#render-me .rm-foot{font-size:13px}
+#render-me .rm-output{min-width:0;border-radius:14px;border:1px solid #d3d8e1;overflow:hidden;align-self:start}
+#render-me .rm-toolbar,#render-me .rm-foot{display:flex;align-items:center;padding:10px;gap:3px;justify-content:space-between;flex-wrap:wrap}
+#render-me .rm-toolbar button{width:auto;font-weight:600;padding:7px;border-color:transparent;font-size:12px}
+#render-me .rm-toolbar button:last-child{margin-left:auto}
+#render-me iframe,#render-me pre{display:block;border:0;width:100%;height:clamp(540px,71vh,820px)}
+#render-me pre{background:#11192c;color:#d1e6ff;padding:20px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.7 monospace}
+@media(max-width:800px){#render-me .rm-work{grid-template-columns:100%;gap:12px}#render-me .rm-themes{grid-template-columns:repeat(4,1fr)}#render-me .rm-themes button{padding:7px 1px;text-align:center;font-size:12px}#render-me i{display:none}#render-me aside{gap:5px}#render-me textarea{height:78px}#render-me .rm-toolbar{padding:5px}#render-me .rm-toolbar button{padding:6px 4px}}

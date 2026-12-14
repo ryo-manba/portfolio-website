@@ -19,6 +19,7 @@ export const metadata: Metadata = {
 };
 
 const labProjects = [
+  { slug: "render-me", title: "Render Me", date: "2026-12-15" },
   {
     slug: "summarizer-api",
     title: "Summarizer API Demo",
